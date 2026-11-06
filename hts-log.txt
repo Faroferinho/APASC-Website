@@ -1,0 +1,26 @@
+HTTrack3.51-0 launched on Fri, 06 Nov 2026 15:46:34 at https://apasc.org.br/ONG/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" https://apasc.org.br/ONG/ -O1 C:\Users\User\Documents\Projetos\APASC\Website\APASC +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:47:38	Error: 	"Bad Request" (400) at link https://apasc.org.br/ONG/wp-admin/admin-ajax.php (from https://apasc.org.br/ONG/)
+15:47:39	Warning: 	Moved Permanently for https://apasc.org.br/ONG/?p=27
+15:47:39	Warning: 	File has moved from https://apasc.org.br/ONG/?p=27 to https://apasc.org.br/ONG/quem-somos/
+15:47:39	Warning: 	Moved Permanently for https://apasc.org.br/ONG/?p=29
+15:47:39	Warning: 	File has moved from https://apasc.org.br/ONG/?p=29 to https://apasc.org.br/ONG/atuacao/
+15:47:39	Warning: 	Moved Permanently for https://apasc.org.br/ONG/?p=31
+15:47:39	Warning: 	File has moved from https://apasc.org.br/ONG/?p=31 to https://apasc.org.br/ONG/historia-da-apasc/
+15:47:39	Warning: 	Moved Permanently for https://apasc.org.br/ONG/?p=34
+15:47:39	Warning: 	File has moved from https://apasc.org.br/ONG/?p=34 to https://apasc.org.br/ONG/documentos-e-transparencia/
+15:47:39	Warning: 	Moved Permanently for https://apasc.org.br/ONG/?p=84
+15:47:39	Warning: 	File has moved from https://apasc.org.br/ONG/?p=84 to https://apasc.org.br/ONG/contato/
+15:47:44	Error: 	"Not Found" (404) at link https://apasc.org.br/ONG/contato/optusnet.com.au (from https://apasc.org.br/ONG/wp-content/plugins/wpforms-lite/assets/lib/mailcheck.min.js?ver=1.1.2)
+15:47:44	Error: 	"Not Found" (404) at link https://apasc.org.br/ONG/contato/com.au (from https://apasc.org.br/ONG/wp-content/plugins/wpforms-lite/assets/lib/mailcheck.min.js?ver=1.1.2)
+15:47:44	Error: 	"Not Found" (404) at link https://apasc.org.br/ONG/contato/net.au (from https://apasc.org.br/ONG/wp-content/plugins/wpforms-lite/assets/lib/mailcheck.min.js?ver=1.1.2)
+
+HTTrack Website Copier/3.51-0 mirror complete in 1 minutes 10 seconds : 123 links scanned, 111 files written (11310892 bytes overall) [11692102 bytes received at 167030 bytes/sec], 1144 bytes transferred using HTTP compression in 2 files, ratio 100%, 9.5 requests per connection
+(4 errors, 10 warnings, 0 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)
