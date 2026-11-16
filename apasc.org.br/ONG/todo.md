@@ -1,7 +1,8 @@
 # **General Stuff**
 
 - [x]  Fix Indentation;
-- [ ]  Create a single CSS file to be referenced in the project;
+- [x]  Create a single CSS file to be referenced in the project;
+- [x]  Create a single JavaScript file to be referenced in the project;
 - [ ]  Check if there is any real need to have 17 index.html;
 - [ ]  Rename if appropriate;
 - [ ]  Check the PHP file for the APIs being called:
@@ -14,22 +15,22 @@
 
 ## **Index.html:**
 
-- [ ]  Check if there is no way to collapse all the link files to remove a few lines of code;
-- [ ]  Confirm the need to keep the wp css classes;
-- [ ]  Fix bad line breaks;
-- [ ]  Group all <meta/> tags together;
-- [ ]  Remove the empty pair of parenthesis following the parenthesis holding the function in the first script tag inside the body;
-- [ ]  Fix the problem with the rolling text not being aligned with the full page length;
+- [x]  Check if there is no way to collapse all the link files to remove a few lines of code;
+- [x]  Confirm the need to keep the wp css classes;
+- [x]  Fix bad line breaks;
+- [x]  Group all <meta/> tags together;
+- [x]  Remove the empty pair of parenthesis following the parenthesis holding the function in the first script tag inside the body;
+- [x]  Fix the problem with the rolling text not being aligned with the full page length;
 - [ ]  Check if there's any way to optimize the news segment (the part of the website that pulls info from the Instagram page);
 - [ ]  index(4 hex).html:
     - [ ]  They all redirect to the correct page;
 
 ## **Atuacao:**
 
-- [ ]  Check if there is no way to collapse all the link files to remove a few lines of code;
-- [ ]  Confirm the need to keep the wp css classes;
-- [ ]  Fix bad line breaks;
-- [ ]  Group all <meta/> tags together;
+- [x]  Check if there is no way to collapse all the link files to remove a few lines of code;
+- [x]  Confirm the need to keep the wp css classes;
+- [x]  Fix bad line breaks;
+- [x]  Group all <meta/> tags together;
 - [ ]  Same problem with the banner in the first page, where the "Quer somar forças com a APASC?" is not on the full page width;
 
 ## **Comments\Feed:**
