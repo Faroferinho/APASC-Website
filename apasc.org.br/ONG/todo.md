@@ -39,26 +39,26 @@
 
 ## **Contato:**
 
-- [ ]  Check if there is no way to collapse all the link files to remove a few lines of code;
-    - [ ]  index;
-    - [ ]  com;
-    - [ ]  net;
-    - [ ]  optusnet;
-- [ ]  Confirm the need to keep the wp css classes;
-    - [ ]  index;
-    - [ ]  com;
-    - [ ]  net;
-    - [ ]  optusnet;
-- [ ]  Fix bad line breaks;
-    - [ ]  index;
-    - [ ]  com;
-    - [ ]  net;
-    - [ ]  optusnet;
-- [ ]  Group all <meta/> tags together;
-    - [ ]  index;
-    - [ ]  com;
-    - [ ]  net;
-    - [ ]  optusnet;
+- [x]  Check if there is no way to collapse all the link files to remove a few lines of code;
+    - [x]  index;
+    - [x]  com;
+    - [x]  net;
+    - [x]  optusnet;
+- [x]  Confirm the need to keep the wp css classes;
+    - [x]  index;
+    - [x]  com;
+    - [x]  net;
+    - [x]  optusnet;
+- [x]  Fix bad line breaks;
+    - [x]  index;
+    - [x]  com;
+    - [x]  net;
+    - [x]  optusnet;
+- [x]  Group all <meta/> tags together;
+    - [x]  index;
+    - [x]  com;
+    - [x]  net;
+    - [x]  optusnet;
 - [ ]  Mouse Pointer just disappears in the contact us form lol (the gray background mixes with the grey "insert text" pointer);
 - [ ]  Add a "* = necessary question" to the contact us form;
 - [ ]  com:
@@ -66,10 +66,10 @@
 
 ## **Docs & Transparencia:**
 
-- [ ]  Check if there is no way to collapse all the link files to remove a few lines of code;
-- [ ]  Confirm the need to keep the wp css classes;
-- [ ]  Group all <meta/> tags together;
-- [ ]  Fix bad line breaks;
+- [x]  Check if there is no way to collapse all the link files to remove a few lines of code;
+- [x]  Confirm the need to keep the wp css classes;
+- [x]  Group all <meta/> tags together;
+- [x]  Fix bad line breaks;
 
 ## **Feed:**
 
@@ -77,19 +77,19 @@
 
 ## **História:**
 
-- [ ]  Check if there is no way to colapse all the link files to remove a few lines of code;
-- [ ]  Confirm the need to keep the wp css classes;
-- [ ]  Group all <meta/> tags together;
-- [ ]  Fix bad line breaks;
+- [x]  Check if there is no way to colapse all the link files to remove a few lines of code;
+- [x]  Confirm the need to keep the wp css classes;
+- [x]  Group all <meta/> tags together;
+- [x]  Fix bad line breaks;
 - [ ]  Make the timelime of ranges to be two points (ex: '95 ~ '99 -> point + dashed line + point)
 - [ ]  Make a card, and when you click on it, a new block apears with the text with more deep information;
 
 ## **Quem somos:**
 
-- [ ]  Check if there is no way to colapse all the link files to remove a few lines of code;
-- [ ]  Confirm the need to keep the wp css classes;
-- [ ]  Group all <meta/> tags together;
-- [ ]  Fix bad line breaks;
+- [x]  Check if there is no way to colapse all the link files to remove a few lines of code;
+- [x]  Confirm the need to keep the wp css classes;
+- [x]  Group all <meta/> tags together;
+- [x]  Fix bad line breaks;
 
 # **Implement a framework**
 
